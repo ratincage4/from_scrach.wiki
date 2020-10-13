@@ -31,18 +31,17 @@ while index <= 100:
 ```
 ## 打印九九乘法表
 ```Python
-i,j = 1,1  # i为列，j为行
-i,j = 1,1  # i为列，j为行
-while j<=9:
-    while i<=9:
-        m = i*j
-        if i<=j:
-            print("%i*%i=%i " %(i,j,m), end="")  # end=""不换行
-        i += 1
+col, row = 1, 1
+while row <= 9:
+    while col <= 9:
+        multi = col*row
+        if col <= row:
+            print("%i*%i=%i " % (col, row, multi), end="")  # end=""不换行
+        col += 1
         pass
     print()  # print为空，换行；\n，加一空行
-    i = 1
-    j += 1
+    col = 1
+    row += 1
     pass
 ```
 输出：
