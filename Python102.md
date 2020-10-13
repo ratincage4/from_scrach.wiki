@@ -23,3 +23,11 @@ else:  # 选配
     print("You Lose……")
 ```
 ### 2. 循环流程
+```Python
+index = 1
+while index <= 100:
+    print(index)
+    index += 1
+    pass
+```
+输出1~100
