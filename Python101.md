@@ -29,11 +29,11 @@ Ubuntu自带Python2和Python3，Windows 需手动下载安装
 无需指定变量类型，直接赋值，如 a=4
 1. 基本数据类型：数字num：整形int、浮点型float、复数complex、布尔型bool
 2. 高级数据类型：字符串str、字典dict、元组Tuple、列表list
-a=4
+`a=4
 print(a, type(a))
 a=4.14
 print(a, type(a))
 a=4-2j  #Python中复数表示
 print(a, type(a), a.real, a.imag)   #实数部分，虚数部分
 a=True
-print(a, type(a))
+print(a, type(a))`
