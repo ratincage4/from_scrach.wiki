@@ -23,6 +23,9 @@ Ubuntu自带Python2和Python3，Windows 需手动下载安装
 * Linux平台注释：在Linux系统中，py文件首行为 #!/user/bin/python3，用来指定Python解析器的路径
 * 编码注释：# -- coding=utf-8 -- ，Python3默认编码方式为utf-8，所以不需要
 
+## 快捷键
+选中代码块，Tab，整个代码块右移
+
 ## 变量：
 无需指定变量类型，直接赋值，如 a=4
 ### 1. 基本数据类型：
