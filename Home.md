@@ -8,5 +8,5 @@ Welcome to the from_scrach wiki!
 [运算符](https://github.com/ratincage4/from_scrach/wiki/Python101/#运算符) |
 [输入输出](https://github.com/ratincage4/from_scrach/wiki/Python101/#输出) |
 * [Python102](https://github.com/ratincage4/from_scrach/wiki/Python102) |
-[控制流程](https://github.com/ratincage4/from_scrach/wiki/Python102/#控制流程) |
+[流程控制](https://github.com/ratincage4/from_scrach/wiki/Python102/#流程控制) |
 [打印九九乘法表](https://github.com/ratincage4/from_scrach/wiki/Python102/#打印九九乘法表) |
