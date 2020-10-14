@@ -39,6 +39,23 @@ for i in r:
     print(i, end=" ")  # 输出1~23
     pass
 ```
+### 3.组合流程
+* for...else
+* while...else
+```
+account = "zhao"
+password = "1234"
+for i in range(3):
+    name = input("请输入账号名：")
+    pw = input("请输入密码：")
+    if account == name and password ==pw:
+        print("登陆成功")
+        break  # else中也不会执行，while...else同理
+    pass
+else:
+    print("账号密码错误3次，账号已锁定")
+```
+
 ## break-continue
 * break：退出循环，结束整个循环
 ```Python
@@ -53,6 +70,8 @@ for i in r:
     # 在此处print，输出 1 3 6 10 15 ……
 print(sum)  #此处只输出最后结果105
 ```
+for...else循环体，如果for中有break，else中语句也不再执行
+
 * continue：跳过本次循环，继续下一次循环
 ```Python
 r2 = range(1, 50, 1)
