@@ -22,12 +22,18 @@ else:  # 选配
     print("You Lose……")
 ```
 ### 2. 循环流程
+* while
 ```Python
+# 遍历1~100
 index = 1
 while index <= 100:
     print(index)
     index += 1
     pass
+```
+* for
+```Python
+
 ```
 ## 打印九九乘法表
 ```Python
