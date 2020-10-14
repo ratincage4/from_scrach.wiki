@@ -39,7 +39,7 @@ for i in r:
     print(i, end=" ")  # 输出1~23
     pass
 ```
-### 3. break、continue
+## break、continue
 * break：退出循环，结束整个循环
 ```Python
 r = range(1, 50, 1)
