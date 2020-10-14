@@ -31,10 +31,40 @@ while index <= 100:
     index += 1
     pass
 ```
-* for
+* for 
 ```Python
-
+# range：生成一个数据集合列表，range(起始,结束,步长)
+r = range(1, 24, 1)  # 左包右不包
+for i in r:
+    print(i, end=" ")  # 输出1~23
+    pass
 ```
+### 3. break、continue
+* break：退出循环，结束整个循环
+```Python
+r = range(1, 50, 1)
+sum = 0
+for i in r:
+    if sum > 100:
+        break  # 从1开始加，结果大于100时，退出
+        pass
+    sum += i
+    # print(sum)  # Python根据缩进判断是否在循环体内
+    # 在此处print，输出 1 3 6 10 15 ……
+print(sum)  #此处只输出最后结果105
+```
+* continue：跳过本次循环，继续下一次循环
+```Python
+r2 = range(1, 50, 1)
+sum2 = 0
+for i in r2:
+    if i%2 != 0:
+        continue  # 奇数跳出本次循环，直接执行下一次循环
+        pass
+    sum2 += i
+print(sum2)  # 600
+```
+
 ## 打印九九乘法表
 ```Python
 col, row = 1, 1
@@ -42,7 +72,7 @@ while row <= 9:
     while col <= 9:
         multi = col*row
         if col <= row:
-            print("%i*%i=%i " % (col, row, multi), end="")  # end=""不换行
+            print("%i*%i=%i" % (col, row, multi), end=" ")  # end=" "不换行，后加一空格
         col += 1
         pass
     print()  # print为空，换行；\n，加一空行
