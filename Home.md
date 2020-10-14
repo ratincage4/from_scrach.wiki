@@ -1,5 +1,5 @@
 Welcome to the from_scrach wiki!
-1. Python 
+# 1. Python 
 * [Python101](https://github.com/ratincage4/from_scrach/wiki/Python101) |
 [优缺点](https://github.com/ratincage4/from_scrach/wiki/Python101/#优点) |
 [注释](https://github.com/ratincage4/from_scrach/wiki/Python101/#注释) |
@@ -10,3 +10,4 @@ Welcome to the from_scrach wiki!
 * [Python102](https://github.com/ratincage4/from_scrach/wiki/Python102) |
 [流程控制](https://github.com/ratincage4/from_scrach/wiki/Python102/#流程控制) |
 [打印九九乘法表](https://github.com/ratincage4/from_scrach/wiki/Python102/#打印九九乘法表) |
+[打印等腰三角形](https://github.com/ratincage4/from_scrach/wiki/Python102/#打印等腰三角形) |
