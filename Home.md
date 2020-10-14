@@ -9,5 +9,6 @@ Welcome to the from_scrach wiki!
 [输入输出](https://github.com/ratincage4/from_scrach/wiki/Python101/#输出) |
 * [Python102](https://github.com/ratincage4/from_scrach/wiki/Python102) |
 [流程控制](https://github.com/ratincage4/from_scrach/wiki/Python102/#流程控制) |
+[break continue](https://github.com/ratincage4/from_scrach/wiki/Python102/#break continue) |
 [打印九九乘法表](https://github.com/ratincage4/from_scrach/wiki/Python102/#打印九九乘法表) |
 [打印等腰三角形](https://github.com/ratincage4/from_scrach/wiki/Python102/#打印等腰三角形) |
