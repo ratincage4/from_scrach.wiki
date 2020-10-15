@@ -7,14 +7,13 @@ Welcome to the from_scrach wiki!
 [变量](https://github.com/ratincage4/from_scrach/wiki/Python101/#变量) |
 [运算符](https://github.com/ratincage4/from_scrach/wiki/Python101/#运算符) |
 [输入输出](https://github.com/ratincage4/from_scrach/wiki/Python101/#输出) |
-* [Python102](https://github.com/ratincage4/from_scrach/wiki/Python102) |
-[流程控制](https://github.com/ratincage4/from_scrach/wiki/Python102/#流程控制) |
-[break-continue](https://github.com/ratincage4/from_scrach/wiki/Python102/#break-continue) |
-[打印九九乘法表](https://github.com/ratincage4/from_scrach/wiki/Python102/#打印九九乘法表) |
-[打印等腰三角形](https://github.com/ratincage4/from_scrach/wiki/Python102/#打印等腰三角形) |
-* [Python103 高级数据类型](https://github.com/ratincage4/from_scrach/wiki/Python103) |
-[索引 共有方法](https://github.com/ratincage4/from_scrach/wiki/Python103/#高级数据类型) |
-[字符串](https://github.com/ratincage4/from_scrach/wiki/Python103/#字符串) |
-[列表](https://github.com/ratincage4/from_scrach/wiki/Python103/#列表) |
-[字典](https://github.com/ratincage4/from_scrach/wiki/Python103/#字典) |
+* [Python102 流程控制](https://github.com/ratincage4/from_scrach/wiki/Python102_流程控制) |
+[break-continue](https://github.com/ratincage4/from_scrach/wiki/Python102_流程控制/#break-continue) |
+[打印九九乘法表](https://github.com/ratincage4/from_scrach/wiki/Python102_流程控制/#打印九九乘法表) |
+[打印等腰三角形](https://github.com/ratincage4/from_scrach/wiki/Python102_流程控制/#打印等腰三角形) |
+* [Python103 高级数据类型](https://github.com/ratincage4/from_scrach/wiki/Python103_高级数据类型) |
+[索引 共有方法](https://github.com/ratincage4/from_scrach/wiki/Python103_高级数据类型/#高级数据类型) |
+[字符串](https://github.com/ratincage4/from_scrach/wiki/Python103_高级数据类型/#字符串) |
+[列表](https://github.com/ratincage4/from_scrach/wiki/Python103_高级数据类型/#列表) |
+[字典](https://github.com/ratincage4/from_scrach/wiki/Python103_高级数据类型/#字典) |
 [元组](https://github.com/ratincage4/from_scrach/wiki/Python103/#元组) |
