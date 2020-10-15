@@ -12,3 +12,9 @@ Welcome to the from_scrach wiki!
 [break-continue](https://github.com/ratincage4/from_scrach/wiki/Python102/#break-continue) |
 [打印九九乘法表](https://github.com/ratincage4/from_scrach/wiki/Python102/#打印九九乘法表) |
 [打印等腰三角形](https://github.com/ratincage4/from_scrach/wiki/Python102/#打印等腰三角形) |
+* [Python103 高级数据类型](https://github.com/ratincage4/from_scrach/wiki/Python103) |
+[索引 共有方法](https://github.com/ratincage4/from_scrach/wiki/Python103/#高级数据类型) |
+[字符串](https://github.com/ratincage4/from_scrach/wiki/Python103/#字符串) |
+[列表](https://github.com/ratincage4/from_scrach/wiki/Python103/#列表) |
+[字典](https://github.com/ratincage4/from_scrach/wiki/Python103/#字典) |
+[元组](https://github.com/ratincage4/from_scrach/wiki/Python103/#元组) |
