@@ -17,8 +17,8 @@ Welcome to the from_scrach wiki!
 [列表](https://github.com/ratincage4/from_scrach/wiki/Python103_高级数据类型/#列表) |
 [字典](https://github.com/ratincage4/from_scrach/wiki/Python103_高级数据类型/#字典) |
 [元组](https://github.com/ratincage4/from_scrach/wiki/Python103/#元组) |
-* [Python104 函数](https://github.com/ratincage4/from_scrach/wiki/Python103_函数) |
-[带参函数 参数分类](https://github.com/ratincage4/from_scrach/wiki/Python103_函数/#带参函数) |
-[返回值](https://github.com/ratincage4/from_scrach/wiki/Python103_函数/#返回值) |
-[嵌套调用](https://github.com/ratincage4/from_scrach/wiki/Python103_函数/#嵌套调用) |
-[案例](https://github.com/ratincage4/from_scrach/wiki/Python103_函数/#案例) |
+* [Python104 函数](https://github.com/ratincage4/from_scrach/wiki/Python104_函数) |
+[带参函数 参数分类](https://github.com/ratincage4/from_scrach/wiki/Python104_函数/#带参函数) |
+[返回值](https://github.com/ratincage4/from_scrach/wiki/Python104_函数/#返回值) |
+[嵌套调用](https://github.com/ratincage4/from_scrach/wiki/Python104_函数/#嵌套调用) |
+[案例](https://github.com/ratincage4/from_scrach/wiki/Python104_函数/#案例) |
