@@ -148,6 +148,7 @@ print(list5)  # ['a', 'hh', 'o', 'zz']
 以键值对的形式创建{'key':'value', 'key':'value'}  
 可以增删改查  
 无序，键(key)不能重复，只能是不可变类型，如数字、字符串、元组  
+修改：dict.update(dict2)，update中dict2必须是字典
 ```Python
 dict1 = {'name': 'zhao'}
 dict1['name'] = 'Zhao'  # 修改，key一样，value后面的覆盖前面的
