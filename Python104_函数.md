@@ -91,3 +91,71 @@ complex_func()  # () {}
 complex_func(1, 2, 3, name='kris')  # (1, 2, 3) {'name': 'kris'}
 complex_func(name='kris')  # () {'name': 'kris'}
 ```
+
+## 返回值
+* 函数内部有return，就可以返回实际的值，否则返回None  
+* 可以返回任意类型，取决于return后面元素的类型
+* 在一个函数体内，可以有多个return值，但只能返回一个return
+* 如果函数体内执行了return，意味着函数就执行完成退出了，return后面的代码将不会被执行
+```Python
+# start~end 区间内整数累加
+def cal_sum(start, end):
+    sum = 0
+    while start <= end:
+        sum += start
+        start += 1
+        pass
+    return sum  # 返回整形
+print(cal_sum(5,10))  # 45
+
+def return_any_type():
+    return 1, 2, 3  # <class 'tuple'>
+    return {'name': 'tom'}  # <class 'dict'> This code is unreachable
+print(type(return_any_type()))
+```
+
+## 嵌套调用
+在一个函数内部调用另一个函数，可以访问另一个函数的变量，但不能重新赋值（rebind）  
+```Python
+def func1():
+    print('func1', end=' ')
+    pass
+def func2():
+    print('func2', end=' ')
+    func1()
+    print('func2', end=' ')
+    pass
+func2()  # func2 func1 func2 
+```
+
+## 案例
+#### 1. 列表奇数位的元素返回一个新的列表
+```Python
+def odd_list(*args):
+    i = 0
+    out_list = []
+    while i < len(args):
+        if i % 2 != 0:
+            out_list.append(args[i])
+            pass
+        i += 1
+        pass
+    return out_list
+print(odd_list(0,1,2,3,4,5,6,7))  # [1, 3, 5, 7]
+```
+#### 2. 传入的字典每个value的长度只保留前二，返回新的字典
+```Python
+def only_two(**kwargs):
+    dict_two = {}  # 新字典
+    print(kwargs)
+    for key, value in kwargs.items():
+        if len(value) > 2:
+            value1 = value[0:2]
+        else:
+            value1 = value
+        dict_two[key] = value1
+        pass
+    return dict_two
+dict_old = {'name': 'zhao', 'age': '26', 'pro': 'none'}
+print(only_two(**dict_old))  # {'name': 'zh', 'age': '26', 'pro': 'no'}
+```
