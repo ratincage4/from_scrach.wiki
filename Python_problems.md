@@ -9,8 +9,14 @@ for i in range(1,23,1):
 print(sorted(dict1.items(), key=lambda d: d[0]))
 ```
 
-```
+```Python
 tup1 = (49, 6, 24, 35, 4)
 print(sorted(tup1, key=lambda x: x-1))  # [4, 6, 24, 35, 49]
 print(sorted(tup1, key=lambda x: x*-1))  # [49, 35, 24, 6, 4]
+```
+
+```Python
+tup2 = ('a', 'b', 'C', 'd')
+print(sorted(tup2))  # ['C', 'a', 'b', 'd']
+print(sorted(tup2, key=str.lower))  # ['C', 'a', 'b', 'd']
 ```
