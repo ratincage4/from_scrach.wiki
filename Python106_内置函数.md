@@ -102,14 +102,14 @@ print(bytes('你好Python!321', encoding='utf-8'))
 sort 只能用在 list 上，sorted 可以对所有可迭代对象进行排序操作  
 list 的 sort 方法返回的是对已知列表进行操作，内建函数 sorted 方法返回的是一个新的列表  
 
-* reverse( )
-* range( ) ：range(start, stop[, step]) 前包后不包
-* zip( ) ：用于将可迭代对象作为参数，将对象中对应元素一一打包成元组，返回由这些元祖组成的列表
-    如果各个迭代器的元素个数不一样，则取最短对象的长度
-    利用 * 号操作符，可以将元祖解压成列表，*zip()为zip()函数的逆过程
-* enumerate( ) ：将一个可遍历的数据对象（列表、元组、字符串等）组合为一个索引序列，同时列出下标和数据
-    enumerate(sequence[, start=0])  start为下标起始位置
-    返回 enumerate（枚举）对象，一般用在for循环中
+* reverse( )  
+* range( ) ：range(start, stop[, step]) 前包后不包  
+* zip( ) ：用于将可迭代对象作为参数，将对象中对应元素一一打包成元组，返回由这些元祖组成的列表  
+    如果各个迭代器的元素个数不一样，则取最短对象的长度  
+    利用 * 号操作符，可以将元祖解压成列表，*zip()为zip()函数的逆过程  
+* enumerate( ) ：将一个可遍历的数据对象（列表、元组、字符串等）组合为一个索引序列，同时列出下标和数据  
+    enumerate(sequence[, start=0])  start为下标起始位置  
+    返回 enumerate（枚举）对象，一般用在for循环中  
 
 ```Python
 li0 = []
