@@ -5,14 +5,13 @@ https://docs.python.org/3.10/library/functions.html
 https://www.runoob.com/python/python-built-in-functions.html  
 
 ### 数学运算函数
-1. abs() 绝对值
-2. round() 近似值（不一定是四舍五入，与Python版本和浮点数的精度有关）
-3. pow() 求幂运算
-4. divmod() 求余和商
-5. max() 
-6. min()
-7. sum()
-8. eval() 动态执行表达式
+* abs( ) ：绝对值
+* round( ) ：近似值（不一定是四舍五入，与Python版本和浮点数的精度有关）
+* pow( ) ：求幂运算
+* divmod( ) 求余和商
+* max( )  、 min( ) 、 sum( )
+* eval( ) ：动态执行表达式
+
 ```Python
 print(abs(10), abs(-10))  # 10 10
 print(round(3.15, 1), round(-3.54))  # 3.1 -4
@@ -41,25 +40,23 @@ eval('test()')  # Did I ran? 可以调用函数
 ```
 
 ### 类型转换函数
-1. int() float() str()
-2. ord()
-3. chr()  
-    chr(i) i为range(256)即0~255范围内的一个整数，返回值为i对应的ASCII码  
+* int( ) 、 float( ) 、 str( )
+* ord( ) ：以一个字符串（Unicode 字符）作为参数，返回对应的 ASCII 数值，或者 Unicode 数值。
+* chr( ) ：chr(i) i为range(256)即0~255范围内的一个整数，返回值为i对应的ASCII码  
     i 可以是10进制也可以是16进制的数字
-4. bool() 转换为布尔型
+* bool( ) ：转换为布尔型
     下列对象相当于False：[] () {} 0 None 0.0 ''，其他为True
-5. bin() 十进制转二进制
-6. hex() 十进制转十六进制
-7. oct() 十进制转八进制
-8. list() 将元祖转换为列表
-9. tuple()  
-    tuple(iterable) 可迭代对象，可以是列表、字典、元组  
+* bin( ) ：十进制转二进制
+* hex( ) ：十进制转十六进制
+* oct( ) ：十进制转八进制
+* list( ) ：将元祖转换为列表
+* tuple( ) ：tuple(iterable) 可迭代对象，可以是列表、字典、元组  
     字典转元组会返回字典key组成的元组
-10. dict() 
+* dict( ) ：  
     dict(**kwargs) 关键字  
     dict(mapping, **kwargs) 元素的容器（映射函数zip）  
     dict(iterable, **kwargs) 可迭代对象  
-11. bytes() 转换为字节数组，数组中元素可变，每个元素值范围0~255
+* bytes( ) ：转换为字节数组，数组中元素可变，每个元素值范围0~255
 
 > 0x开头表示16进制；0b开头表示二进制；0o开头表示八进制 
  
@@ -92,12 +89,60 @@ print(bytes('你好Python!321', encoding='utf-8'))
 ```
 
 ### 序列操作函数
-1. all() 用于判断给定的可迭代参数iterable中所有元素是否都为True，是返回True  
+序列包含 str、list、tuple
+* all( ) ：用于判断给定的可迭代参数iterable中所有元素是否都为True，是返回True  
     0、空、None、False 之外都为True，**空元组、空列表返回值为True**  
     iterable 为元组或列表  
-2. any()
-3. sorted()
-4. reverse()
-5. range()
-6. zip()
-7. enumerate()
+* any( ) ：用于判断给定的可迭代参数iterable中所有元素是否都为False，是返回False  
+    即只要有一个元素为True，就返回True，相当于‘or’，all()相当于‘and’  
+    0、空、False 外都为True  
+* sorted( )：sorted(iterable[, key=none, reverse=False])   
+    key：用来比较的元素，只有一个参数，来自可迭代对象，指定可迭代对象中的一个元素来进行排序  
+> sort 与 sorted 区别：  
+sort 只能用在 list 上，sorted 可以对所有可迭代对象进行排序操作  
+list 的 sort 方法返回的是对已知列表进行操作，内建函数 sorted 方法返回的是一个新的列表  
+
+* reverse( )
+* range( ) ：range(start, stop[, step]) 前包后不包
+* zip( ) ：用于将可迭代对象作为参数，将对象中对应元素一一打包成元组，返回由这些元祖组成的列表
+    如果各个迭代器的元素个数不一样，则取最短对象的长度
+    利用 * 号操作符，可以将元祖解压成列表，*zip()为zip()函数的逆过程
+* enumerate( ) ：将一个可遍历的数据对象（列表、元组、字符串等）组合为一个索引序列，同时列出下标和数据
+    enumerate(sequence[, start=0])  start为下标起始位置
+    返回 enumerate（枚举）对象，一般用在for循环中
+
+```Python
+li0 = []
+li1 = [1, 2, 3]
+li2 = [0, 1, 2, 3]
+print(all(li0), all(li1), all(li2))  # True True False
+print(any(li0), any(li1), any(li2))  # False True True
+
+tup1 = (49, 6, 24, 35, 4)
+print(sorted(tup1))  # [4, 6, 24, 35, 49]
+print(sorted(tup1, reverse=True))  # [49, 35, 24, 6, 4]
+print(sorted(tup1, key=lambda x: x-1))  # [4, 6, 24, 35, 49]
+print(sorted(tup1, key=lambda x: x*-1))  # [49, 35, 24, 6, 4]
+tup2 = ('a', 'b', 'C', 'd')
+print(sorted(tup2))  # ['C', 'a', 'b', 'd']
+print(sorted(tup2, key=str.lower))  # ['C', 'a', 'b', 'd']
+
+s1 = [1, 2, 3]
+s2 = [1, 2]
+s3 = ['a', 'b', 'c']
+li3 = zip(s1, s3)  # l13为zip类型
+print(list(li3))  # [(1, 'a'), (2, 'b'), (3, 'c')]
+li4 = zip(s2, s3)
+print(list(li4))  # [(1, 'a'), (2, 'b')]
+# *zip解压成原先的数据
+s11, s33 = zip(*zip(s1, s3))
+print(s11, s33)  # (1, 2, 3) ('a', 'b', 'c')
+
+seasons = ['Spring', 'Sum', 'Fall', 'W']
+enum1 = enumerate(seasons, start=2)
+print(list(enum1))  # [(2, 'Spring'), (3, 'Sum'), (4, 'Fall'), (5, 'W')]
+for i, element in enumerate(seasons):
+    print(i, ':', element, end=' ; ')
+    pass  # 0 : Spring ; 1 : Sum ; 2 : Fall ; 3 : W ; 
+```
+
