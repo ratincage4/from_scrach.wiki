@@ -27,3 +27,8 @@ Welcome to the from_scrach wiki!
 [参数引用传值](https://github.com/ratincage4/from_scrach/wiki/Python105_函数2/#参数引用传值) |
 [匿名函数](https://github.com/ratincage4/from_scrach/wiki/Python105_函数2/#匿名函数) |
 [递归函数](https://github.com/ratincage4/from_scrach/wiki/Python105_函数2/#递归函数) |
+* [Python106 内置函数](https://github.com/ratincage4/from_scrach/wiki/Python106_内置函数) |
+[数学运算](https://github.com/ratincage4/from_scrach/wiki/Python106_内置函数/#数学运算函数) |
+[类型转换](https://github.com/ratincage4/from_scrach/wiki/Python106_内置函数/#类型转换函数) |
+[序列操作](https://github.com/ratincage4/from_scrach/wiki/Python106_内置函数/#序列操作函数) |
+
