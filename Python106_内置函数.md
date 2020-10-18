@@ -146,3 +146,43 @@ for i, element in enumerate(seasons):
     pass  # 0 : Spring ; 1 : Sum ; 2 : Fall ; 3 : W ; 
 ```
 
+### 集合set
+无序且不重复的元素集合
+* add( ) 
+* clear( )
+* difrence( ) ：差集  
+    a.difference(b)：a中存在的-b中存在的
+* intersection( ) ：交集，a、b中都有的
+* union( ) ：并集， a|b ，a、b中所有不重复的元素
+* pop( ) ：随机移除一个元素，返回此元素值，并将此元素从集合中删除
+* discard( ) ：移除指定元素，返回值为None
+> discard( ) 与 remove( ) 区别：remove( )移除不存在元素时会发生错误；discard( )不会
+* update( ) ：修改集合，添加新的元素或集合到集合中，重复的会忽略
+
+```Python
+set1 = {1, 'a', True}
+print(set1, type(set1))  # {1, 'a'} <class 'set'>
+set2 = set(seasons)
+print(set2)  # {'Fall', 'W', 'Sum', 'Spring'}
+set1.add('Pyt')
+print(set1)  # {1, 'a', 'Pyt'}
+set1.clear()
+print(set1)  # set()
+
+set3 = {3, 49, 23}
+set4 = {49, 24, 4}
+print(set3.difference(set4))  # {3, 23}
+print(set3-set4)  # {3, 23} 与difference相同
+print(set3.intersection(set4))  # {49}
+print(set3.union(set4))  # {49, 3, 4, 23, 24}
+print(set3 | set4)  # {49, 3, 4, 23, 24} 与union相同
+
+print(set4.pop())  # 24
+print(set4)  # {49, 4}
+print(set3.discard(49))  # None
+print(set3.discard(100))  # 不会报错
+print(set3)  # {3, 23}
+
+set3.update(set4)
+print(set3)  # {49, 3, 4, 23}
+```
