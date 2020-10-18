@@ -32,3 +32,4 @@ Welcome to the from_scrach wiki!
 [类型转换函数](https://github.com/ratincage4/from_scrach/wiki/Python106_内置函数/#类型转换函数) |
 [序列操作函数](https://github.com/ratincage4/from_scrach/wiki/Python106_内置函数/#序列操作函数) |
 [集合set](https://github.com/ratincage4/from_scrach/wiki/Python106_内置函数/#集合set) |
+[案例](https://github.com/ratincage4/from_scrach/wiki/Python106_内置函数/#案例) |
