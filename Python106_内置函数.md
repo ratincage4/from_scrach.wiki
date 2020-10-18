@@ -186,3 +186,33 @@ print(set3)  # {3, 23}
 set3.update(set4)
 print(set3)  # {49, 3, 4, 23}
 ```
+
+### 案例
+```Python
+# 大小和尚100个，馒头100个，大和尚一人三个馒头，小和尚三人一个馒头
+# 求大小和尚各有多少个
+for dahe in range(1, 100):
+    if int(dahe * 3 + (100 - dahe) / 3) == 100:
+        print('大和尚', dahe, '个，小和尚', 100 - dahe, '个')
+        pass  # # 大和尚 25 个，小和尚 75 个
+    pass
+
+# 找出列表中唯一一个只出现过一次的数字
+li_a = [4,15,4,8,4,15]
+set_a = set(li_a)  # 去除重复的，所有数字
+print(set_a)  # {8, 4, 15}
+for i in set_a:
+    li_a.remove(i)
+    pass
+set_b = set(li_a)  # 只剩重复的
+print(set_b)  # {4, 15}
+# 方法1：遍历找出在a不在b的元素
+for i in set_a:
+    if i not in set_b:
+        print(i)
+        pass
+    pass
+# 方法2：-或difference()取差集
+set_final = set_a-set_b  # {8}
+print(list(set_final)[0])  # 8
+```
