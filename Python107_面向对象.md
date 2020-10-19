@@ -58,4 +58,92 @@ xh.eat('橘子')  # 小花喜欢吃橘子
 ```
 
 ## self
-self 和对象指向同一个内存地址，可以认为self就是对象的引用
+self 和对象指向同一个内存地址，可以认为self就是对象自己  
+某个对象调用类的方法时，Python解释器会把对象作为第一个参数传递给 self  
+self 只有在类中定义实例方法的时候才有意义  
+self 名字可以更改成其他任意名字，只是约定俗成 self
+
+```Python
+class Car:
+    def self_id(self):
+        print(self)  # <__main__.Car object at 0x03061688>
+        print('self id is', id(self))  # self id is 60167816
+        pass
+
+bmw = Car()
+bmw.self_id()
+print(bmw)  # <__main__.Car object at 0x03061688>
+print('对象id is', id(bmw))  # 对象id is 60167816
+```
+
+## 魔法方法
+Python内置好的特定方法，方法名为“__xx__”，会自动被调用  
+* 初始化__init__ ：用来做对象属性初始化，相当于构造方法  
+    接受类的实例 self，并对其进行构造  
+* 转字符串__str__ ：将对象转换成字符串，自定义格式  
+* 创建实例对象__new__ ：创建并返回一个实例对象，调用一次获得一个对象  
+    主要用来做单例模式，可以控制创建对象的一些属性限定  
+    必须有return，返回该实例  
+    至少有一个参数是 cls，代表要实例的对象，Python解释器自动提供  
+* 获取类__class__ ：获得已知对象的类（对象.__class__）  
+* 删除__del__ ：程序运行结束后，销毁对象，释放资源  
+> 实例化过程中首先执行__new__函数，返回object，之后才会执行__init__函数  
+
+```Python
+class Animal:
+    def __init__(self, name, color):
+        self.name = name
+        self.color = color
+        print('----执行__init__函数----')
+    def __str__(self):
+        return 'name is %s, color is %s' % (self.name, self.color)
+    def __new__(cls, *args, **kwargs):
+        print('----执行__new__函数----')
+        return object.__new__(cls)  # 这里真正创建对象实例
+
+dog = Animal('wangwang', 'white')
+print(dog)
+# ----执行__new__----
+# ----执行__init__----
+# name is wangwang, color is white
+```
+
+## 案例
+双人对战
+```Python
+import time
+class Gamer:
+    def __init__(self, name, blood):
+        self.name = name
+        self.blood = 100  # 以init函数中的初始值为准
+    def tong(self, enemy):
+        enemy.blood -= 10
+        print('【{}】捅了【{}】一刀'.format(self.name, enemy.name))
+    def kan(self, enemy):
+        enemy.blood -= 15
+        print('【{}】砍了【{}】一大刀'.format(self.name, enemy.name))
+    def pill(self):
+        self.blood += 10
+        print('【{}】吃了一颗补血药'.format(self.name))
+    def __str__(self):
+        return '【{}】还剩【{}】血量'.format(self.name, self.blood)
+
+ximen = Gamer('西门吹雪', 100)
+yegu = Gamer('叶孤城', 0)
+
+while True:
+    if ximen.blood<=0 or yegu.blood<=0:
+        break
+    print('------------------------------')
+    ximen.tong(yegu)
+    print(ximen, '----', yegu)
+    print('------------------------------')
+    yegu.kan(ximen)
+    print(ximen, '----', yegu)
+    print('------------------------------')
+    ximen.pill()
+    print(ximen, '----', yegu)
+    time.sleep(1)  # 暂停（休眠）一秒钟
+    pass
+print('对战结束！')
+```
