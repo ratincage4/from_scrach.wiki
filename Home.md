@@ -33,3 +33,10 @@ Welcome to the from_scrach wiki!
 [序列操作函数](https://github.com/ratincage4/from_scrach/wiki/Python106_内置函数/#序列操作函数) |
 [集合set](https://github.com/ratincage4/from_scrach/wiki/Python106_内置函数/#集合set) |
 [案例](https://github.com/ratincage4/from_scrach/wiki/Python106_内置函数/#案例) |
+* [Python107 面向对象](https://github.com/ratincage4/from_scrach/wiki/Python107_面向对象) |
+[类与对象](https://github.com/ratincage4/from_scrach/wiki/Python107_面向对象/#类与对象) |
+[实例方法与属性](https://github.com/ratincage4/from_scrach/wiki/Python107_面向对象/#实例方法与属性) |
+[__init__方法](https://github.com/ratincage4/from_scrach/wiki/Python107_面向对象/#__init__方法) |
+[self](https://github.com/ratincage4/from_scrach/wiki/Python107_面向对象/#self) |
+[魔法方法](https://github.com/ratincage4/from_scrach/wiki/Python107_面向对象/#魔法方法) |
+[案例](https://github.com/ratincage4/from_scrach/wiki/Python107_面向对象/#案例) |
