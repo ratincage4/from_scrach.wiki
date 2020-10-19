@@ -1,5 +1,6 @@
 # 面向对象
 面向对象编程：OOP（Object Oriented Programming）  
+三大特征：封装、继承、多态
 面向过程：根据业务逻辑从上至下写代码（C）
 
 ## 类与对象
