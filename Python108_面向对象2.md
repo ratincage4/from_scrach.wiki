@@ -191,4 +191,76 @@ for items in list_obj:
 ```
 
 ## 类属性和实例属性
+* 类属性：能被所有类对象和实例对象访问  
+    访问类属性：类名.属性名  
+    类属性是所有实例对象共一份  
+* 实例属性：仅能通过实例对象访问  
+> 若存在相同名称类属性和实例属性的话，实例属性优先级最高
+
+```Python
+class Student:
+    name = 'liming'
+    def __init__(self, age):
+        self.age = age
+
+# 通过实例对象访问类属性和实例属性
+lm = Student(21)
+print(lm.name, lm.age)  # liming 21
+lm.name = 'wanggang'  # 更改此实例对象的name
+print(lm.name, lm.age)  # wanggang 21
+
+# 通过类对象访问实例属性 无法访问
+# print(Student.name, Student.age)
+# type object 'Student' has no attribute 'age'
+
+Student.name = 'zhangshua'  # 通过类对象更改类属性
+zs = Student(24)
+print(zs.name, zs.age)
+```
+
 ## 类方法和静态方法
+* 类方法：类对象所拥有的方法，需要用装饰器 @classmethod 来标识  
+    第一个参数必须是类对象，一般为 cls  
+    可以通过类对象、实例对象调用  
+* 静态方法：类对象拥有的方法，用 @staticmethod 来标识，不需要任何参数  
+    静态方法主要存放逻辑代码，不会涉及到类中方法和属性的操作，本身与类和实例对象没有交互  
+    一般情况下，不会通过实例对象访问静态方法  
+    静态方法中调用类属性需要通过类对象：类名.属性名
+```
+class People:
+    country = 'china'
+    @classmethod
+    def get_country(cls):
+        return cls.country  # 访问类属性
+    @classmethod
+    def change_country(cls, new_country):
+        cls.country = new_country  # 在类方法中修改类属性的值
+    @staticmethod
+    def get_data():
+        return People.country
+    @staticmethod
+    def sum(x, y):  # 带参数的静态方法
+        return x+y
+
+print(People.get_country())  # china 通过类对象直接引用类方法
+p1 = People()
+print(p1.get_country())  # china 通过实例对象访问类方法
+
+# 通过类方法修改类属性
+People.change_country('england')
+print(People.get_country())  # england
+p2 = People()
+print(p2.get_country())  # england
+
+print(People.get_data(), People.sum(4, 2))  # england 6
+p3 = People()
+print(p3.get_data())  # england
+
+# 静态方法demo 返回当前系统时间
+import time
+class TimeTest:
+    @staticmethod
+    def get_time():
+        return time.strftime('%H:%M:%S', time.localtime())
+print(TimeTest.get_time())  # 17:32:38
+```
