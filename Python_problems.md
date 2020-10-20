@@ -22,3 +22,5 @@ print(sorted(tup2, key=str.lower))  # ['C', 'a', 'b', 'd']
 ```
 
 可变的数据类型、可迭代的数据类型
+
+import time
